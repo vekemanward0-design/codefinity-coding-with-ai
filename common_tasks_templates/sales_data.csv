@@ -1,0 +1,11 @@
+OrderID,CustomerName,Email,Product,Quantity,Price,Date
+1,John Doe,john@example.com,Widget A,3,19.99,2023-07-10
+2,Jane Smith,jane@domain.com,Gadget B,2,24.99,2023-07-11
+3,Bob Johnson,,Widget A,1,19.99,2023-07-12
+4,Alice Williams,alice@gmail.com,Gadget C,4,29.99,2023-07-10
+5,,charlie@example.com,Gadget D,1,39.99,2023-07-13
+6,Michael Green,michael@mail.com,Widget B,5,14.99,2023-07-14
+7,Sara Brown,,Gadget A,3,19.99,2023-07-15
+8,Tom White,tom@example.com,Widget C,2,9.99,2023-07-16
+9,Emily Black,emily@domain.com,Widget D,1,,2023-07-17
+10,,dave@example.com,Gadget B,2,24.99,2023-07-18
